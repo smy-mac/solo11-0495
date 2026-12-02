@@ -1,0 +1,418 @@
+[
+  {
+    "command": "observe baseline",
+    "request": "normal-1",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "A-m",
+      "version": "A-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "A-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-2",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "B-m",
+      "version": "B-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "B-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-3",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "C-m",
+      "version": "C-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "C-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-4",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "ab-m",
+      "version": "ab-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "ab-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-5",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "c-j",
+      "version": "c-j-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "c-j-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-6",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "A",
+      "device": "A-seat",
+      "point": "A-m",
+      "reading": "A-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "A-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "A-m-initial",
+      "after.baseline": "A-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-7",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "B",
+      "device": "B-seat",
+      "point": "B-m",
+      "reading": "B-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "B-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "B-m-initial",
+      "after.baseline": "B-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-8",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "C",
+      "device": "C-seat",
+      "point": "C-m",
+      "reading": "C-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "C-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "C-m-initial",
+      "after.baseline": "C-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-9",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "A",
+      "device": "AB-joint",
+      "point": "ab-m",
+      "reading": "ab-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "ab-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "ab-m-initial",
+      "after.baseline": "ab-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-10",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "C",
+      "device": "C-joint",
+      "point": "c-j",
+      "reading": "c-j-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "c-j-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "c-j-initial",
+      "after.baseline": "c-j-base"
+    }
+  },
+  {
+    "command": "observe assess",
+    "request": "normal-11",
+    "data": {
+      "at": "2030-01-01T00:02:00Z"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.lanes.A-main.status": "eligible"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "failure-12",
+    "data": {
+      "at": "2030-01-01T00:03:00Z",
+      "span": "A",
+      "device": "A-seat",
+      "point": "A-m",
+      "reading": "conflicting",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 13,
+      "baseline": "A-m-base",
+      "source": "冲突样本"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "conflicting",
+      "after.baseline": "A-m-base"
+    }
+  },
+  {
+    "command": "traffic reserve",
+    "request": "failure-13",
+    "data": {
+      "at": "2030-01-01T00:04:00Z",
+      "trip": "unknown-vehicle",
+      "vehicle": "unknown-vehicle-vehicle",
+      "direction": "forward",
+      "route": [
+        "A-main"
+      ],
+      "start": "2030-01-01T00:05:00Z",
+      "end": "2030-01-01T00:06:00Z",
+      "groups": [
+        {
+          "type": "single",
+          "demand": 2
+        },
+        {
+          "type": "tandem",
+          "demand": 3
+        }
+      ]
+    },
+    "expect": "LANE_UNKNOWN",
+    "checks": {
+      "after": null,
+      "evidence.lanes.A-main.reasons.0.reason": "READING_CONFLICT"
+    }
+  },
+  {
+    "command": "observe validity",
+    "request": "failure-14",
+    "data": {
+      "at": "2030-01-01T00:05:00Z",
+      "point": "A-m",
+      "valid": true,
+      "reading": "A-m-initial",
+      "reason": "复查来源后确认原件",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "affected_lanes.A-main.status": "eligible"
+    }
+  },
+  {
+    "command": "repair open",
+    "request": "failure-15",
+    "data": {
+      "at": "2030-01-01T00:06:00Z",
+      "order": "bearing-order",
+      "device": "B-seat",
+      "crew": "crew-a"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.status": "pending"
+    }
+  },
+  {
+    "command": "repair accept-part",
+    "request": "failure-16",
+    "data": {
+      "at": "2030-01-01T00:07:00Z",
+      "order": "bearing-order",
+      "part": "part-bad",
+      "series": "wrong",
+      "interface": "I",
+      "generation": "G",
+      "receipt": "bad-part",
+      "operator": "crew-a",
+      "witness": "observer"
+    },
+    "expect": "PART_MISMATCH",
+    "checks": {
+      "after": "pending"
+    }
+  },
+  {
+    "command": "repair step",
+    "request": "failure-17",
+    "data": {
+      "at": "2030-01-01T00:08:00Z",
+      "order": "bearing-order",
+      "action": "lift",
+      "amount": 101,
+      "from": "P",
+      "to": "J",
+      "receipt": "bad-lift",
+      "operator": "crew-a",
+      "witness": "observer"
+    },
+    "expect": "SUPPORT_CAPACITY",
+    "checks": {
+      "after": "pending"
+    }
+  },
+  {
+    "command": "traffic reserve",
+    "request": "failure-18",
+    "data": {
+      "at": "2030-01-01T00:09:00Z",
+      "trip": "bad-axle",
+      "vehicle": "bad-axle-vehicle",
+      "direction": "forward",
+      "route": [
+        "A-main"
+      ],
+      "start": "2030-01-01T00:13:00Z",
+      "end": "2030-01-01T00:15:00Z",
+      "groups": [
+        {
+          "type": "single",
+          "demand": 4
+        }
+      ]
+    },
+    "expect": "AXLE_LIMIT",
+    "checks": {
+      "after": null,
+      "group": 0
+    }
+  },
+  {
+    "command": "traffic reserve",
+    "request": "failure-19",
+    "data": {
+      "at": "2030-01-01T00:10:00Z",
+      "trip": "winner",
+      "vehicle": "winner-vehicle",
+      "direction": "forward",
+      "route": [
+        "A-main"
+      ],
+      "start": "2030-01-01T00:13:00Z",
+      "end": "2030-01-01T00:15:00Z",
+      "groups": [
+        {
+          "type": "single",
+          "demand": 2
+        },
+        {
+          "type": "tandem",
+          "demand": 3
+        }
+      ]
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "reserved"
+    }
+  },
+  {
+    "command": "traffic reserve",
+    "request": "failure-20",
+    "data": {
+      "at": "2030-01-01T00:11:00Z",
+      "trip": "loser",
+      "vehicle": "loser-vehicle",
+      "direction": "forward",
+      "route": [
+        "A-main",
+        "B-main"
+      ],
+      "start": "2030-01-01T00:13:00Z",
+      "end": "2030-01-01T00:15:00Z",
+      "groups": [
+        {
+          "type": "single",
+          "demand": 2
+        },
+        {
+          "type": "tandem",
+          "demand": 3
+        }
+      ]
+    },
+    "expect": "WINDOW_CONFLICT",
+    "checks": {
+      "after": null,
+      "blocker": "winner"
+    }
+  }
+]

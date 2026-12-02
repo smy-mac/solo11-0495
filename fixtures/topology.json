@@ -1,0 +1,356 @@
+{
+  "version": "synthetic-v1",
+  "bridge": "bridge-demo",
+  "start": "2020-01-01T00:00:00Z",
+  "end": "2040-01-01T00:00:00Z",
+  "max_age": 1800,
+  "zones": [
+    [
+      10,
+      20,
+      -3,
+      3
+    ],
+    [
+      20,
+      30,
+      -4,
+      4
+    ]
+  ],
+  "span_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "spans": {
+    "A": {
+      "total": 100,
+      "supports": {
+        "P": {
+          "initial": 100,
+          "temporary": false,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        "J": {
+          "initial": 0,
+          "temporary": true,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        "Q": {
+          "initial": 0,
+          "temporary": true,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    "B": {
+      "total": 100,
+      "supports": {
+        "P": {
+          "initial": 100,
+          "temporary": false,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        "J": {
+          "initial": 0,
+          "temporary": true,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        "Q": {
+          "initial": 0,
+          "temporary": true,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    "C": {
+      "total": 100,
+      "supports": {
+        "P": {
+          "initial": 100,
+          "temporary": false,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        "J": {
+          "initial": 0,
+          "temporary": true,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        "Q": {
+          "initial": 0,
+          "temporary": true,
+          "capacity": 100,
+          "traffic": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "devices": {
+    "A-seat": {
+      "type": "bearing",
+      "spans": [
+        "A"
+      ],
+      "seat": "P",
+      "series": "S",
+      "interface": "I",
+      "generation": "G",
+      "points": [
+        "A-m"
+      ]
+    },
+    "B-seat": {
+      "type": "bearing",
+      "spans": [
+        "B"
+      ],
+      "seat": "P",
+      "series": "S",
+      "interface": "I",
+      "generation": "G",
+      "points": [
+        "B-m"
+      ]
+    },
+    "C-seat": {
+      "type": "bearing",
+      "spans": [
+        "C"
+      ],
+      "seat": "P",
+      "series": "S",
+      "interface": "I",
+      "generation": "G",
+      "points": [
+        "C-m"
+      ]
+    },
+    "AB-joint": {
+      "type": "joint",
+      "spans": [
+        "A",
+        "B"
+      ],
+      "points": [
+        "ab-m"
+      ]
+    },
+    "C-joint": {
+      "type": "joint",
+      "spans": [
+        "C"
+      ],
+      "points": [
+        "c-j"
+      ]
+    }
+  },
+  "lanes": {
+    "A-main": {
+      "span": "A",
+      "devices": [
+        "A-seat"
+      ],
+      "supports": [
+        "P",
+        "J",
+        "Q"
+      ],
+      "directions": [
+        "forward",
+        "reverse"
+      ],
+      "total": 6,
+      "groups": {
+        "tandem": 3,
+        "single": 3
+      }
+    },
+    "B-main": {
+      "span": "B",
+      "devices": [
+        "B-seat"
+      ],
+      "supports": [
+        "P",
+        "J",
+        "Q"
+      ],
+      "directions": [
+        "forward",
+        "reverse"
+      ],
+      "total": 6,
+      "groups": {
+        "tandem": 3,
+        "single": 3
+      }
+    },
+    "C-main": {
+      "span": "C",
+      "devices": [
+        "C-seat"
+      ],
+      "supports": [
+        "P",
+        "J",
+        "Q"
+      ],
+      "directions": [
+        "forward",
+        "reverse"
+      ],
+      "total": 6,
+      "groups": {
+        "tandem": 3,
+        "single": 3
+      }
+    },
+    "A-aux": {
+      "span": "A",
+      "devices": [
+        "AB-joint"
+      ],
+      "supports": [
+        "P"
+      ],
+      "directions": [
+        "forward",
+        "reverse"
+      ],
+      "total": 6,
+      "groups": {
+        "tandem": 3,
+        "single": 3
+      }
+    },
+    "B-aux": {
+      "span": "B",
+      "devices": [
+        "AB-joint"
+      ],
+      "supports": [
+        "J"
+      ],
+      "directions": [
+        "forward",
+        "reverse"
+      ],
+      "total": 6,
+      "groups": {
+        "tandem": 3,
+        "single": 3
+      }
+    },
+    "C-aux": {
+      "span": "C",
+      "devices": [
+        "C-joint"
+      ],
+      "supports": [
+        "J",
+        "Q",
+        "P"
+      ],
+      "directions": [
+        "forward",
+        "reverse"
+      ],
+      "total": 6,
+      "groups": {
+        "tandem": 3,
+        "single": 3
+      }
+    }
+  }
+}

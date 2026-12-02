@@ -1,0 +1,395 @@
+[
+  {
+    "command": "observe baseline",
+    "request": "normal-1",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "A-m",
+      "version": "A-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "A-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-2",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "B-m",
+      "version": "B-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "B-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-3",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "C-m",
+      "version": "C-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "C-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-4",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "ab-m",
+      "version": "ab-m-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "ab-m-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe baseline",
+    "request": "normal-5",
+    "data": {
+      "at": "2030-01-01T00:00:00Z",
+      "point": "c-j",
+      "version": "c-j-base",
+      "start": "2020-01-01T00:00:00Z",
+      "end": "2040-01-01T00:00:00Z",
+      "low": 10,
+      "high": 30,
+      "offset": 10
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "c-j-base",
+      "after.offset": 10
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-6",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "A",
+      "device": "A-seat",
+      "point": "A-m",
+      "reading": "A-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "A-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "A-m-initial",
+      "after.baseline": "A-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-7",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "B",
+      "device": "B-seat",
+      "point": "B-m",
+      "reading": "B-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "B-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "B-m-initial",
+      "after.baseline": "B-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-8",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "C",
+      "device": "C-seat",
+      "point": "C-m",
+      "reading": "C-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "C-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "C-m-initial",
+      "after.baseline": "C-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-9",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "A",
+      "device": "AB-joint",
+      "point": "ab-m",
+      "reading": "ab-m-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "ab-m-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "ab-m-initial",
+      "after.baseline": "ab-m-base"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-10",
+    "data": {
+      "at": "2030-01-01T00:01:00Z",
+      "span": "C",
+      "device": "C-joint",
+      "point": "c-j",
+      "reading": "c-j-initial",
+      "captured": "2030-01-01T00:01:00Z",
+      "temperature": 15,
+      "raw": 12,
+      "baseline": "c-j-base",
+      "source": "采集回执"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "c-j-initial",
+      "after.baseline": "c-j-base"
+    }
+  },
+  {
+    "command": "observe assess",
+    "request": "normal-11",
+    "data": {
+      "at": "2030-01-01T00:02:00Z"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.lanes.A-main.status": "eligible"
+    }
+  },
+  {
+    "command": "repair open",
+    "request": "normal-12",
+    "data": {
+      "at": "2030-01-01T00:03:00Z",
+      "order": "joint-order",
+      "device": "AB-joint",
+      "crew": "crew-a"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.status": "pending"
+    }
+  },
+  {
+    "command": "repair step",
+    "request": "normal-13",
+    "data": {
+      "at": "2030-01-01T00:04:00Z",
+      "order": "joint-order",
+      "action": "service-joint",
+      "spans": [
+        "A",
+        "B"
+      ],
+      "work": "装置模拟检修",
+      "receipt": "joint-work",
+      "operator": "crew-a",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "working"
+    }
+  },
+  {
+    "command": "observe record",
+    "request": "normal-14",
+    "data": {
+      "at": "2030-01-01T00:05:00Z",
+      "span": "A",
+      "device": "AB-joint",
+      "point": "ab-m",
+      "reading": "joint-after",
+      "captured": "2030-01-01T00:05:00Z",
+      "temperature": 20,
+      "raw": 14,
+      "baseline": "ab-m-base",
+      "source": "完工测量"
+    },
+    "expect": "OK",
+    "checks": {
+      "after.id": "joint-after",
+      "after.baseline": "ab-m-base"
+    }
+  },
+  {
+    "command": "repair submit",
+    "request": "normal-15",
+    "data": {
+      "at": "2030-01-01T00:06:00Z",
+      "order": "joint-order",
+      "receipt": "joint-submit",
+      "operator": "crew-a",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "awaiting_acceptance"
+    }
+  },
+  {
+    "command": "repair accept",
+    "request": "normal-16",
+    "data": {
+      "at": "2030-01-01T00:07:00Z",
+      "order": "joint-order",
+      "receipt": "joint-accept",
+      "operator": "reviewer",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "accepted"
+    }
+  },
+  {
+    "command": "traffic reserve",
+    "request": "normal-17",
+    "data": {
+      "at": "2030-01-01T00:08:00Z",
+      "trip": "drive",
+      "vehicle": "drive-vehicle",
+      "direction": "forward",
+      "route": [
+        "A-main",
+        "B-main"
+      ],
+      "start": "2030-01-01T00:09:00Z",
+      "end": "2030-01-01T00:11:00Z",
+      "groups": [
+        {
+          "type": "single",
+          "demand": 2
+        },
+        {
+          "type": "tandem",
+          "demand": 3
+        }
+      ]
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "reserved"
+    }
+  },
+  {
+    "command": "traffic enter",
+    "request": "normal-18",
+    "data": {
+      "at": "2030-01-01T00:09:00Z",
+      "trip": "drive",
+      "receipt": "drive-in",
+      "operator": "dispatcher",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "in_bridge",
+      "cleared": 0
+    }
+  },
+  {
+    "command": "traffic clear-segment",
+    "request": "normal-19",
+    "data": {
+      "at": "2030-01-01T00:10:00Z",
+      "trip": "drive",
+      "lane": "A-main",
+      "receipt": "drive-a",
+      "operator": "dispatcher",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "in_bridge",
+      "cleared": 1
+    }
+  },
+  {
+    "command": "traffic clear-segment",
+    "request": "normal-20",
+    "data": {
+      "at": "2030-01-01T00:11:00Z",
+      "trip": "drive",
+      "lane": "B-main",
+      "receipt": "drive-b",
+      "operator": "dispatcher",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "in_bridge",
+      "cleared": 2
+    }
+  },
+  {
+    "command": "traffic exit",
+    "request": "normal-21",
+    "data": {
+      "at": "2030-01-01T00:12:00Z",
+      "trip": "drive",
+      "receipt": "drive-out",
+      "operator": "dispatcher",
+      "witness": "observer"
+    },
+    "expect": "OK",
+    "checks": {
+      "after": "exited",
+      "cleared": 2
+    }
+  }
+]
